@@ -4,8 +4,7 @@ Nombre del grupo: androiDes
 
 Miembros:
 - José Silva Castro. 
-  Rol: CEO
-  Funcionalidades: 
+  Rol: CEO, encargado de la coordinación, representación, gestión del ciclo de vida, documentación general, arquitectur, integración de submódulos y testing
 - Antón Cao Lago . 
   Rol: COO y CTO
   Funcionalidades: 
