@@ -21,6 +21,7 @@ Funcionalidades críticas:
 * Los usuarios podrán almacenar entradas de los conciertos
 * Los usuarios podrán compartir contenido multimedia del concierto (fotos, vídeos, etc...)
 * Los usuarios podrán crear grupos con otros usuarios para ir juntos al concierto
+* Los usuarios podrán recibir tokens dentro de la aplicación y canjearlos como donaciones a artistas o descuentos en conciertos
 
 Funcionalidades no críticas: 
 * Los usuarios podrán escanear canciones con Shazam y ver próximos conciertos del artista
