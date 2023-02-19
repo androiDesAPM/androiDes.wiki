@@ -10,7 +10,7 @@ Es una aplicación que te ayuda a encontrar todos los conciertos en directo en u
 * Puedes consultar los próximos conciertos de cualquier artista o ciudad y comprar entradas directamente en la aplicación.
 * Puedes añadir espectáculos y retransmisiones en directo que te interesen directamente al calendario de tu teléfono o envíarselos a tus amigos.
 
-![Screenshot_2023-02-17-19-25-33-91_dc18cd25d1bc376b5326ed6349c0cfd3|50](https://user-images.githubusercontent.com/74609158/219971349-9019aef2-076e-4a3e-9586-6e95c4f1048e.jpg)
+![Screenshot_2023-02-17-19-25-33-91_dc18cd25d1bc376b5326ed6349c0cfd3|20](https://user-images.githubusercontent.com/74609158/219971349-9019aef2-076e-4a3e-9586-6e95c4f1048e.jpg)
 
 
 ### 3. Live Music Radar
