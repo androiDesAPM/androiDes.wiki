@@ -1,6 +1,6 @@
 A continuación listamos una serie de aplicaciones con funcionalidades similares a la nuestra, describiendo brevemente nuestra experiencia con ellas.
 
- 1.Songkick Concerts
+### 1.Songkick Concerts
 
 ### 2.Bandsintown: 
 Es una aplicación que te ayuda a encontrar todos los conciertos en directo en un solo lugar. Te mantiene conectado con los artistas que te gustan a través de conciertos virtuales transmitidos directamente a tu dispositivo o encuentra entradas para los próximos espectáculos y giras.
@@ -13,11 +13,11 @@ Es una aplicación que te ayuda a encontrar todos los conciertos en directo en u
 
 
 
-3. Live Music Radar
+### 3. Live Music Radar
 
-4. Wegow
+### 4. Wegow
 
-5. Dice
+### 5. Dice
 
 
 
