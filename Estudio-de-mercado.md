@@ -2,7 +2,7 @@ A continuación listamos una serie de aplicaciones con funcionalidades similares
 
 - Songkick Concerts
 
-- Bandsintown: es una aplicación que te ayuda a encontrar todos los conciertos en directo en un solo lugar. Te mantiene conectado con los artistas que te gustan a través de conciertos virtuales transmitidos directamente a tu dispositivo o encuentra entradas para los próximos espectáculos y giras.
+- ## Bandsintown: es una aplicación que te ayuda a encontrar todos los conciertos en directo en un solo lugar. Te mantiene conectado con los artistas que te gustan a través de conciertos virtuales transmitidos directamente a tu dispositivo o encuentra entradas para los próximos espectáculos y giras.
 * Funcionalidades:
 * Puedes ver miles de conciertos virtuales en función de tus artistas favoritos, géneros o fechas.
 * Envía notificaciones cuando los grupos que te gustan estén de gira, hagan una retransmisión en directo o toquen en un festival.
