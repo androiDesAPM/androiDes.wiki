@@ -18,12 +18,10 @@ Es una aplicación que te ayuda a encontrar todos los conciertos en directo en u
 
 
 ### 3. Live Music Radar
-
+Anton
 ### 4. Wegow
-
+Anton
 ### 5. Dice
-
-### 5. Skiddle
 
 
 
