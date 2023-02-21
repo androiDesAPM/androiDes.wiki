@@ -26,15 +26,6 @@ Anton
 <img src="https://user-images.githubusercontent.com/125596071/220434623-ad3aaa2a-3e61-4000-a649-05ccd191b166.png" width="200" height="355">
 <img src="https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png" width="200" height="355">
 
-![captura-2](https://user-images.githubusercontent.com/125596071/220434560-8688de0e-9860-452c-be44-b25736b974ef.png)
-
-![captura-3](https://user-images.githubusercontent.com/125596071/220434578-6bcc5d26-9b27-44c1-a5e0-2bc56cf78906.png)
-
-![captura-4](https://user-images.githubusercontent.com/125596071/220434593-6ed17153-43f1-4959-8cdb-2e74a98e934c.png)
-
-![captura-5](https://user-images.githubusercontent.com/125596071/220434623-ad3aaa2a-3e61-4000-a649-05ccd191b166.png)
-
-![captura-6](https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png)
 
 ### 4. Wegow
 Anton
