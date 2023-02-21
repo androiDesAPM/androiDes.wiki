@@ -6,7 +6,7 @@ La arquitectura cuenta con seis APIs:
 * de grupos de usuarios
 * de conciertos
 
-En el backend de la aplicación se encuentra la lógica de negocio, y se lleva a cabo la comunicación de las APIs externas, que son:
+En el backend de la aplicación se encuentra la lógica de negocio, y se lleva a cabo la comunicación con las APIs externas, que son:
 * Spotify
 * Songkick
 * Shazam
