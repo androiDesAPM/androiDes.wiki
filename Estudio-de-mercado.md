@@ -10,11 +10,11 @@ Es una aplicación que te ayuda a encontrar todos los conciertos en directo en u
 * Puedes consultar los próximos conciertos de cualquier artista o ciudad y comprar entradas directamente en la aplicación.
 * Puedes añadir espectáculos y retransmisiones en directo que te interesen directamente al calendario de tu teléfono o envíarselos a tus amigos.
 
-<img src="https://user-images.githubusercontent.com/74609158/219971736-309e9ce7-b2b0-4082-a474-e8672100d34c.jpg" width="200" height="350">
-<img src="https://user-images.githubusercontent.com/74609158/219971715-a68b6faa-bc8f-400c-9c1b-79ba5d269915.jpg" width="200" height="350">
-<img src="https://user-images.githubusercontent.com/74609158/219971787-8fc8b949-4110-4206-bd76-3d76336e6853.jpg" width="200" height="350">
-<img src="https://user-images.githubusercontent.com/74609158/219971823-32ed8a8a-f102-4ded-b3ed-d3c22e02d3e2.jpg" width="200" height="350">
-<img src="https://user-images.githubusercontent.com/74609158/219971854-95494280-336c-406f-9329-cabf628b9399.jpg" width="200" height="350">
+<img src="https://user-images.githubusercontent.com/74609158/219971736-309e9ce7-b2b0-4082-a474-e8672100d34c.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/74609158/219971715-a68b6faa-bc8f-400c-9c1b-79ba5d269915.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/74609158/219971787-8fc8b949-4110-4206-bd76-3d76336e6853.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/74609158/219971823-32ed8a8a-f102-4ded-b3ed-d3c22e02d3e2.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/74609158/219971854-95494280-336c-406f-9329-cabf628b9399.jpg" width="250" height="500">
 
 
 ### 3. Live Music Radar
