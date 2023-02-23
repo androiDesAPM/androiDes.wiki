@@ -1,6 +1,24 @@
 A continuación listamos una serie de aplicaciones con funcionalidades similares a la nuestra, describiendo brevemente nuestra experiencia con ellas.
 
-### 1.Songkick Concerts
+### 1.Songkick Concerts: 
+La aplicación Songkick Concerts es una herramienta que permite a los usuarios estar informados sobre los conciertos de sus artistas favoritos. Esta aplicación mediante la integración con varias redes sociales hace que la experiencia sea personalizada.
+
+Funcionalidades:
+- Seguir artistas favoritos con importaciones desde Google Play Music, Spotify y Facebook.
+- Recibir notificaciones de conciertos y festivales de artistas favoritos.
+- Consultar todas las opciones de entradas y precios para un espectáculo.
+- Consultar la cartelera de conciertos de todas las ciudades del mundo.
+- Consultar todas las fechas de las próximas giras de cualquier artista.
+- Descubrir nuevos grupos con recomendaciones de conciertos basadas en los gustos musicales del usuario.
+- Compartir conciertos con amigos y hacer planes juntos.
+
+
+<img src="https://user-images.githubusercontent.com/47562043/220990879-cf2762a6-1d72-4377-bd7e-bff0edbb1407.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220990868-f0031228-b7e2-4caf-b593-8648733bd319.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220990873-afcfd456-45e3-4636-970c-a652bc1048ad.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220990874-334e12be-d3b7-4412-8cae-de1dad54ee0b.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220990877-e90853c4-54f7-4040-8b20-b35b5ed0a8bd.jpg" width="250" height="500">
+
 
 ### 2.Bandsintown: 
 Es una aplicación que te ayuda a encontrar todos los conciertos en directo en un solo lugar. Te mantiene conectado con los artistas que te gustan a través de conciertos virtuales transmitidos directamente a tu dispositivo o encuentra entradas para los próximos espectáculos y giras. Funcionalidades:
