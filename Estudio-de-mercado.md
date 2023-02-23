@@ -12,13 +12,11 @@ Funcionalidades:
 - Descubrir nuevos grupos con recomendaciones de conciertos basadas en los gustos musicales del usuario.
 - Compartir conciertos con amigos y hacer planes juntos.
 
-
 <img src="https://user-images.githubusercontent.com/47562043/220990879-cf2762a6-1d72-4377-bd7e-bff0edbb1407.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220990868-f0031228-b7e2-4caf-b593-8648733bd319.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220990873-afcfd456-45e3-4636-970c-a652bc1048ad.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220990877-e90853c4-54f7-4040-8b20-b35b5ed0a8bd.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220990874-334e12be-d3b7-4412-8cae-de1dad54ee0b.jpg" width="250" height="500">
-
 
 ### 2.Bandsintown: 
 Es una aplicación que te ayuda a encontrar todos los conciertos en directo en un solo lugar. Te mantiene conectado con los artistas que te gustan a través de conciertos virtuales transmitidos directamente a tu dispositivo o encuentra entradas para los próximos espectáculos y giras. Funcionalidades:
@@ -33,7 +31,6 @@ Es una aplicación que te ayuda a encontrar todos los conciertos en directo en u
 <img src="https://user-images.githubusercontent.com/74609158/219971787-8fc8b949-4110-4206-bd76-3d76336e6853.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/74609158/219971823-32ed8a8a-f102-4ded-b3ed-d3c22e02d3e2.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/74609158/219971854-95494280-336c-406f-9329-cabf628b9399.jpg" width="250" height="500">
-
 
 ### 3. Live Music Radar
 
@@ -52,7 +49,6 @@ Funcionalidades:
 <img src="https://user-images.githubusercontent.com/125596071/220434593-6ed17153-43f1-4959-8cdb-2e74a98e934c.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434623-ad3aaa2a-3e61-4000-a649-05ccd191b166.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png" width="250" height="500">
-
 
 ### 4. Wegow
 
@@ -112,3 +108,7 @@ Funcionalidades:
 <img src="https://user-images.githubusercontent.com/47562043/220995696-274153f2-a96d-4a1f-9f1c-3a510f480ffe.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220995690-2cc5038d-1481-4dcd-a9fa-155c1fe91986.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220995686-6d35eb48-cae7-4270-9d54-cb6a9060be99.jpg" width="250" height="500">
+
+### 7. TicketSwap, Ticketmaster, entradas.com, Eventbrite, etc.
+
+Existen una serie de aplicaciones cuya funcionalidad principal es la compra-venta de entradas para diferentes tipos de eventos, no sólo conciertos musicales: obras de teatro, eventos deportivos, eventos empresariales, etc. 
