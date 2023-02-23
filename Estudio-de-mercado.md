@@ -54,7 +54,19 @@ Anton
 
 
 
-### 6. Skiddle
+### 6.Skiddle: 
+La aplicación Skiddle agiliza el proceso de asistencia a festivales, raves y conciertos al ofrecer recomendaciones personalizadas, facilitar la compra de entradas y la descarga digital de las mismas.
+Aplicación sólo disponible en UK.
 
+Funcionalidades:
+* Obtener recomendaciones personalizadas de eventos y entradas en Reino Unido.
+* Descubrimiento de eventos en discotecas, conciertos y festivales en la zona del usuario.
+* Comprar entradas online y recepción directamente en smartphone.
+* Permite seguir artistas sincronizando con Apple Music o Spotify.
+* Recepción de alertas si artistas favoritos actuan cerca del usuario.
 
+<img src="https://user-images.githubusercontent.com/47562043/220995686-6d35eb48-cae7-4270-9d54-cb6a9060be99.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220995690-2cc5038d-1481-4dcd-a9fa-155c1fe91986.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220995696-274153f2-a96d-4a1f-9f1c-3a510f480ffe.jpg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/220995701-81ee32fe-9fd4-4569-90de-9b8450b2aa72.jpg" width="250" height="500">
 
