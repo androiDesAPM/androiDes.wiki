@@ -44,14 +44,14 @@ Funcionalidades:
 * Activar el radar para buscar conciertos cerca de tu localización, mostrando la ubicación en la que se realizará cada uno.
 * Buscar conciertos aplicando diversos filtros: ciudad, fechas, gratuitos o de pago, estilo de música, etc.
 * Selecciona un concierto y ver su información: artista, fecha, nombre del lugar, precio, género de música.
-* Comprar entradas para una actuación.
+* Comprar entradas para una actuación redirigiendo a la página web de Wegow.
 * Buscar artistas y ver sus próximos conciertos.
 
 <img src="https://user-images.githubusercontent.com/125596071/220434560-8688de0e-9860-452c-be44-b25736b974ef.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434578-6bcc5d26-9b27-44c1-a5e0-2bc56cf78906.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434593-6ed17153-43f1-4959-8cdb-2e74a98e934c.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434623-ad3aaa2a-3e61-4000-a649-05ccd191b166.png" width="250" height="500">
-
+<img src="https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png" width="250" height="500">
 
 
 ### 4. Wegow
@@ -77,7 +77,6 @@ Funcionalidades:
 <img src="https://user-images.githubusercontent.com/114180519/221028227-b58a84d3-1089-4da0-a2a4-d0ee453c6541.jpeg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/114180519/221028239-9632e125-ed09-4e40-8af8-0a9d60489b07.jpeg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/114180519/221028251-d38d1834-75de-4932-bedb-eefbc69656d5.jpeg" width="250" height="500">
-<img src="https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png" width="250" height="500">
 
 ### 5. Dice
 
