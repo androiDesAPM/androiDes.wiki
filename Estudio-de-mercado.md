@@ -36,23 +36,67 @@ Es una aplicación que te ayuda a encontrar todos los conciertos en directo en u
 
 
 ### 3. Live Music Radar
-Anton
+
+Live Music Radar es una aplicación que permite encontrar y comprar entradas para conciertos. Cuenta con un mapa con geolocalización que nos permite ver que actuaciones musicales habrá a nuestro alrededor, tanto en salas y recintos grandes como en bares, restaurantes, vía pública, etc. 
+
+Funcionalidades:
+
+* Activar el radar para buscar conciertos cerca de tu localización, mostrando la ubicación en la que se realizará cada uno.
+* Buscar conciertos aplicando diversos filtros: ciudad, fechas, gratuitos o de pago, estilo de música, etc.
+* Selecciona un concierto y ver su información: artista, fecha, nombre del lugar, precio, género de música.
+* Comprar entradas para una actuación.
+* Buscar artistas y ver sus próximos conciertos.
 
 <img src="https://user-images.githubusercontent.com/125596071/220434560-8688de0e-9860-452c-be44-b25736b974ef.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434578-6bcc5d26-9b27-44c1-a5e0-2bc56cf78906.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434593-6ed17153-43f1-4959-8cdb-2e74a98e934c.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/125596071/220434623-ad3aaa2a-3e61-4000-a649-05ccd191b166.png" width="250" height="500">
-<img src="https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png" width="250" height="500">
+
 
 
 ### 4. Wegow
-Anton
 
+Esta aplicación además de facilitar la búsqueda de conciertos también contiene funcionalidades de red social: permite crear comunidades, seguir amigos y ver su actividad en la aplicación. Al igual que las anteriores apps, también permite comprar las entradas de las actuaciones.
 
+Funcionalidades:
+* Crear un perfil seleccionando nuestros estilos musicales favoritos y artistas en los que estamos interesados y ofrecer conciertos en base a nuestro perfil.
+* Buscar conciertos aplicando diversos filtros.
+* Comprar entradas para un concierto.
+* Ver la información de un concierto (precio, sala, fecha, etc).
+* Para un concierto, ver los usuarios de la aplicación que asistirán al concierto.
+* Añadir otros usuarios a nuestra lista de amigos.
+* Buscar alojamiento para un concierto.
+* Ver un artista y sus próximos conciertos.
+* Conectar la aplicación con Spotify.
+
+<img src="https://user-images.githubusercontent.com/114180519/221028002-56f6a976-4963-4fb3-b959-dd23c3ab54f7.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028029-547392a0-c0af-48f8-a6c5-6749e3287c25.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028126-c62e5296-27e0-4c16-8021-6b75ebd51bbf.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028138-3c5d39f3-2653-47e6-84bf-76d6910c3277.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028210-96f79607-232c-46f9-9dca-b951584046a8.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028227-b58a84d3-1089-4da0-a2a4-d0ee453c6541.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028239-9632e125-ed09-4e40-8af8-0a9d60489b07.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221028251-d38d1834-75de-4932-bedb-eefbc69656d5.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/125596071/220434642-3495df22-4424-45dc-bb09-0959070627de.png" width="250" height="500">
 
 ### 5. Dice
 
+Con Dice podremos comprar entradas para conciertos, fiestas, discotecas y festivales. Nos ofrece una lista de eventos personalizada en base a nuestras preferencias. También dispone de un mapa para ver representadas las ubicaciones de los eventos (en el caso de Coruña no tiene eventos registrados). 
 
+Funcionalidades:
+
+* Buscar conciertos, artistas o o recintos.
+* Seguir artistas, ver sus próximos conciertos y escuchar su música en la propia aplicación o en Spotify.
+* Ver en el mapa los eventos a nuestro alrededor.
+* Comprar entradas para un evento.
+* Invitar a nuestros amigos al evento.
+
+<img src="https://user-images.githubusercontent.com/114180519/221032010-ff70fc22-1fb3-46db-a4ec-8c5b493c1215.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221032006-0e7ec6d9-8b3d-43e2-9c81-5a0e6dd284f1.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221031998-86224a77-01c1-4a3b-acbd-ac5e72e3858b.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221032005-2582b25a-94ad-4b96-892b-f225bc746d3a.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221032000-780e814e-2093-4b46-b431-c0b8230a1f47.jpeg" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/221032013-77b2b4df-7354-483b-95ae-5977461ad408.jpeg" width="250" height="500">
 
 ### 6.Skiddle: 
 La aplicación Skiddle agiliza el proceso de asistencia a festivales, raves y conciertos al ofrecer recomendaciones personalizadas, facilitar la compra de entradas y la descarga digital de las mismas.
