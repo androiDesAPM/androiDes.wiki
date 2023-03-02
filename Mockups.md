@@ -16,6 +16,7 @@ En la ventana de usuario, este podrá establecer sus datos personales y preferen
 
 <img src="https://user-images.githubusercontent.com/47562043/222462595-95822de9-1a0b-474d-8dbb-8e13586c0745.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/222462711-b67521f0-6b84-4040-b794-11a32f9bb3c7.png" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/125596071/222516933-6e233842-4e44-4d17-a24f-f1cb48991964.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/222463321-8a530c6d-15a3-4292-98c5-db30abbf1a17.png" width="250" height="500">
 
 
