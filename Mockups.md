@@ -18,9 +18,10 @@
 
 
 # Artistas
-<img src="https://user-images.githubusercontent.com/47562043/222463213-c0decafb-c78e-4fa3-ad5e-6ee8ff59cd98.png" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/222463237-855ae230-14f4-4fd2-8108-63f73575114f.png" width="250" height="500">
-<img src="https://user-images.githubusercontent.com/47562043/222463237-855ae230-14f4-4fd2-8108-63f73575114f.png" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/222464043-96c5c094-5315-4538-b160-e4b6012f5f81.png" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/47562043/222463921-609b715e-c670-4340-8741-1916ff86524f.png" width="250" height="500">
+
 
 
 
