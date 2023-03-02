@@ -1,6 +1,6 @@
 A continuación listamos una serie de aplicaciones con funcionalidades similares a la nuestra, describiendo brevemente nuestra experiencia con ellas.
 
-### 1.Songkick Concerts: 
+### 1.Songkick Concerts 
 La aplicación Songkick Concerts es una herramienta que permite a los usuarios estar informados sobre los conciertos de sus artistas favoritos. Esta aplicación mediante la integración con varias redes sociales hace que la experiencia sea personalizada.
 
 Funcionalidades:
@@ -18,7 +18,7 @@ Funcionalidades:
 <img src="https://user-images.githubusercontent.com/47562043/220990877-e90853c4-54f7-4040-8b20-b35b5ed0a8bd.jpg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/47562043/220990874-334e12be-d3b7-4412-8cae-de1dad54ee0b.jpg" width="250" height="500">
 
-### 2.Bandsintown: 
+### 2.Bandsintown 
 Es una aplicación que te ayuda a encontrar todos los conciertos en directo en un solo lugar. Te mantiene conectado con los artistas que te gustan a través de conciertos virtuales transmitidos directamente a tu dispositivo o encuentra entradas para los próximos espectáculos y giras. Funcionalidades:
 * Puedes ver miles de conciertos virtuales en función de tus artistas favoritos, géneros o fechas.
 * Envía notificaciones cuando los grupos que te gustan estén de gira, hagan una retransmisión en directo o toquen en un festival.
@@ -93,7 +93,7 @@ Funcionalidades:
 <img src="https://user-images.githubusercontent.com/114180519/221032000-780e814e-2093-4b46-b431-c0b8230a1f47.jpeg" width="250" height="500">
 <img src="https://user-images.githubusercontent.com/114180519/221032013-77b2b4df-7354-483b-95ae-5977461ad408.jpeg" width="250" height="500">
 
-### 6.Skiddle: 
+### 6.Skiddle 
 La aplicación Skiddle agiliza el proceso de asistencia a festivales, raves y conciertos al ofrecer recomendaciones personalizadas, facilitar la compra de entradas y la descarga digital de las mismas.
 Aplicación sólo disponible en UK.
 
