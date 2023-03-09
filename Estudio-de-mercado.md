@@ -112,3 +112,6 @@ Funcionalidades:
 ### 7. TicketSwap, Ticketmaster, entradas.com, Eventbrite, etc.
 
 Existen una serie de aplicaciones cuya funcionalidad principal es la compra-venta de entradas para diferentes tipos de eventos, no sólo conciertos musicales: obras de teatro, eventos deportivos, eventos empresariales, etc. 
+
+### Conclusiones
+La mayoría de las aplicaciones listadas son muy útiles a la hora de encontrar conciertos y comprar entradas. Lo que hace que alguna de estas destaque sobre las demás es la personalización sobre el usuario, haciendo que este vea información relacionada con sus artistas preferidos. Algunas de estas también permiten la integración con otras Apps, lo que hace que el usuario no tenga casi que preocuparse por decirles a las aplicaciones cuales son sus artistas o géneros favoritos.
