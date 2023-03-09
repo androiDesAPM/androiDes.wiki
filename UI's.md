@@ -13,8 +13,9 @@ En este apartado se muestran los diseños iniciales para cada mockup del apartad
 
 # Usuario
 
-<img src="https://user-images.githubusercontent.com/114180519/224146600-d063aba8-e353-4198-ac9c-e5306021b727.png" width="250" height="500">
-<img src="https://user-images.githubusercontent.com/114180519/224146687-16ddce69-7af6-46cd-9d61-7e4679a337a8.png" width="250" height="500">
+<img src="https://user-images.githubusercontent.com/114180519/224146600-d063aba8-e353-4198-ac9c-e5306021b727.png" width="550" height="500">
+<br>
+<img src="https://user-images.githubusercontent.com/114180519/224146687-16ddce69-7af6-46cd-9d61-7e4679a337a8.png" width="550" height="500">
 <br>
 <img src="https://user-images.githubusercontent.com/47562043/224132738-53843603-b4f1-4f42-9065-41e656482127.png" width="550" height="500">
 
