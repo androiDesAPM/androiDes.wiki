@@ -11,5 +11,6 @@ considera crítico
 ### # Actividades:
 * ArtistDetailsActivity: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto). Estados: **onCreate()** en este estado convierte en el contenido de la vista el layout artist_details y crea los Intents para llamar a las actividades disponibles en esta. 
 * ConcertDetailsActivity: el objetivo de esta actividad es mostrar la información del concierto en concreto y permitir al usuario localizar en el mapa el lugar del concierto (posible fragment). Estados: **onCreate()**
+* BuyTicketsActivity: el objetivo de esta actividad es permitir al usuario comprar entradas para un concierto, en nuestro caso la compra en sí se realiza fuera de nuestra aplicación (ticketmaster, etc). Estados: **onCreate()** guarda el estado de la instancia actual y muestra en el content view el layout buy:ticket
 ### # Fragments:
 * Fragment al moverse entre las pestañas Proximos y Pasados (conciertos) en la vista artist_details
