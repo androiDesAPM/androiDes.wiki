@@ -9,6 +9,6 @@ considera crítico
 * Artist concert: este componente lanza al componente Buy tickets a través del botón "comprar entradas"
 
 ### # Actividades:
-* ArtistDetailsActivity: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto)
-
+* ArtistDetailsActivity: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto). 
+* ConcertDetailsActivity: el objetivo de esta actividad es mostrar la información del concierto en concreto y permitir al usuario localizar en el mapa el lugar del concierto (posible fragment), 
 ### # Fragments:
