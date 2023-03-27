@@ -1,0 +1,1 @@
+E.g., en la pantalla X, va a haber un fragment en esta zona
