@@ -20,3 +20,4 @@ considera crítico
 
 ### # Fragments:
 * Fragment al moverse entre las pestañas Proximos y Pasados (conciertos) en la vista artist_details
+* Fragments para los conciertos de la página de inicio
