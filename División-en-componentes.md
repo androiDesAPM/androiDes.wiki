@@ -5,14 +5,16 @@ Implementación si hay que redefinir algún método concreto que se
 considera crítico
 
 ### # Componentes:
-* Home page: este componente lanza otros dos componentes: "Artist concert" cuando el usuario pulse sobre un concierto y "Search Artis"t si el usuario utiliza el buscador.
-* Search artist: lanza "Artist details" cuando el usuario seleccione alguno de los cantantes que se visualizan en pantalla.
-* Artist details: este componente lanza al componente "Artist concert", a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes "Artist concert" y "Search view".
-* Artist concert: este componente lanza al componente "Buy tickets" a través del botón "Comprar entradas" y se relaciona con los componentes "Artist details", "Buy tickets" y "Home page".
-* Buy tickets: este componente no lanza a ningún otro componente de nuestra aplicación, sino que llama a terceros. Se relaciona únicamente con el componente "Artist concert".
-* User profile: lanza los componentes "My coins" y "My tickets", cada uno tiene su correspondiente botón.
-* My coins: no lanza ningún otro componente.
-* My tickets: lanzaría un componente que permita visualizar el contenido de una entrada cuando el usuario pulse en ella. 
+* **Navigation Bar**: este componente está presente en todas las pantallas de la aplicación y dispone de tres botones que lanzan su correspondiente componente: "Home page", "Map" y "User profile".
+* **Home page**: este componente lanza otros dos componentes: "Artist concert" cuando el usuario pulse sobre un concierto y "Search Artist" si el usuario utiliza el buscador.
+* **Map**: lanza el componente "Artist concert" cuando un usuario selecciona un concierto visible en el mapa.
+* **Search artist**: lanza "Artist details" cuando el usuario seleccione alguno de los cantantes que se visualizan en pantalla.
+* **Artist details**: este componente lanza al componente "Artist concert", a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes "Artist concert" y "Search view".
+* **Artist concert**: este componente lanza al componente "Buy tickets" a través del botón "Comprar entradas" y se relaciona con los componentes "Artist details", "Buy tickets" y "Home page".
+* **Buy tickets**: este componente no lanza a ningún otro componente de nuestra aplicación, sino que llama a terceros. Se relaciona únicamente con el componente "Artist concert".
+* **User profile**: lanza los componentes "My coins" y "My tickets", cada uno tiene su correspondiente botón.
+* **My coins**: no lanza ningún otro componente.
+* **My tickets**: lanzaría un componente que permita visualizar el contenido de una entrada cuando el usuario pulse en ella. 
 
 ### # Actividades:
 * MainActivity: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: **onCreate()** en este estado se realizarán las llamadas a las Apis necesarias para recuperar los conciertos y mostrarlos por pantalla.
