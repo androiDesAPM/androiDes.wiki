@@ -19,13 +19,22 @@ considera crítico
 ### # Actividades:
 * **MainActivity**: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: 
    - **onCreate()**: en este estado se realizarán las llamadas a las Apis necesarias para recuperar los conciertos y mostrarlos por pantalla.
-* MapActivity: en esta actividad se mostrará en un mapa de google una ubicación con los conciertos que se organizarán en ella. Esta ubicación será la nuestra o la que seleccionemos por defecto en caso de no proporcionar la ubicación en tiempo real. También podremos usar una barra de busqueda para mostrar en el mapa los conciertos de la ubicación deseada. Estados: **onCreate()**, se llamará a una API para recuperar la información de los conciertos en una ubicación. Luego se marcará en el mapa tu ubicación y la posición de esos conciertos. **onPause()** , se guardará la información y lo que esté mostrando el mapa para cuando volvamos a esta pantalla.
-* ArtistDetailsActivity: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto). Estados: **onCreate()** en este estado convierte en el contenido de la vista el layout artist_details y crea los Intents para llamar a las actividades disponibles en esta. 
-* ConcertDetailsActivity: el objetivo de esta actividad es mostrar la información del concierto en concreto y permitir al usuario localizar en el mapa el lugar del concierto (posible fragment). Estados: **onCreate()**, **onPause()** si abres el mapa o el mapa es un fragment
-* BuyTicketsActivity: el objetivo de esta actividad es permitir al usuario comprar entradas para un concierto, en nuestro caso la compra en sí se realiza fuera de nuestra aplicación (ticketmaster, etc). Estados: **onCreate()** guarda el estado de la instancia actual y muestra en el content view el layout buy:ticket
-* MyProfileActivity: esta actividad tiene como objetivo mostrar al usuario su información personal y poder editarla. Además, contiene los botones para que el usuario pueda consultar sus monedas y sus entradas. Estados: **onCreate()** se hará una consulta a base de datos para obtener la información del usuario y mostrarla por pantalla.
-* MyCoinsActivity: el objetivo de esta actividad es mostrar las monedas de las que dispone un usuario y permitirle realizar donaciones a artistas usando estas monedas. Estados: **onCreate()** se consultan en base de datos las monedas del usuario y se muestran por pantalla.
-* MyTicketsActivity: esta actividad permite al usuario ver una lista con todas sus entradas, cada entrada puede abrirse para ver su contenido. Estados: **onCreate()** se consultan en base de datos las entradas asociadas al usuario y se muestran por pantalla.
+* **MapActivity**: en esta actividad se mostrará en un mapa de google una ubicación con los conciertos que se organizarán en ella. Esta ubicación será la nuestra o la que seleccionemos por defecto en caso de no proporcionar la ubicación en tiempo real. También podremos usar una barra de busqueda para mostrar en el mapa los conciertos de la ubicación deseada. Estados: 
+   - **onCreate()**: se llamará a una API para recuperar la información de los conciertos en una ubicación. Luego se marcará en el mapa tu ubicación y la posición de esos conciertos. 
+   - **onPause()**: se guardará la información y lo que esté mostrando el mapa para cuando volvamos a esta pantalla.
+* **ArtistDetailsActivity**: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto). Estados: 
+   - **onCreate()** en este estado convierte en el contenido de la vista el layout artist_details y crea los Intents para llamar a las actividades disponibles en esta. 
+* **ConcertDetailsActivity**: el objetivo de esta actividad es mostrar la información del concierto en concreto y permitir al usuario localizar en el mapa el lugar del concierto (posible fragment). Estados: 
+   - **onCreate()** 
+   - **onPause()**: si abres el mapa o el mapa es un fragment.
+* **BuyTicketsActivity**: el objetivo de esta actividad es permitir al usuario comprar entradas para un concierto, en nuestro caso la compra en sí se realiza fuera de nuestra aplicación (ticketmaster, etc). Estados: 
+   - **onCreate()** guarda el estado de la instancia actual y muestra en el content view el layout buy:ticket.
+* **MyProfileActivity**: esta actividad tiene como objetivo mostrar al usuario su información personal y poder editarla. Además, contiene los botones para que el usuario pueda consultar sus monedas y sus entradas. Estados: 
+   - **onCreate()**: se hará una consulta a base de datos para obtener la información del usuario y mostrarla por pantalla.
+* **MyCoinsActivity**: el objetivo de esta actividad es mostrar las monedas de las que dispone un usuario y permitirle realizar donaciones a artistas usando estas monedas. Estados: 
+   - **onCreate()**: se consultan en base de datos las monedas del usuario y se muestran por pantalla.
+* **MyTicketsActivity**: esta actividad permite al usuario ver una lista con todas sus entradas, cada entrada puede abrirse para ver su contenido. Estados: 
+   - **onCreate()**: se consultan en base de datos las entradas asociadas al usuario y se muestran por pantalla.
 
 ### # Fragments:
 * Fragment al moverse entre las pestañas Proximos y Pasados (conciertos) en la vista artist_details
