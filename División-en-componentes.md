@@ -16,6 +16,11 @@ considera crítico
 * **My coins**: no lanza ningún otro componente.
 * **My tickets**: lanzaría un componente que permita visualizar el contenido de una entrada cuando el usuario pulse en ella. 
 
+En el diagrama siguiente se ilustran estos componentes y los componentes a los que lanzan:
+
+![DiagramaComponentes](https://user-images.githubusercontent.com/114180519/228645034-9f5418f3-acc8-4bed-b185-edcfb674864a.png)
+
+
 ### # Actividades:
 * **MainActivity**: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: 
    - **onCreate()**: en este estado se realizarán las llamadas a las Apis necesarias para recuperar los conciertos y mostrarlos por pantalla.
