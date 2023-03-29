@@ -39,7 +39,3 @@ En el diagrama siguiente se ilustran estos componentes y los componentes a los q
    - **onCreate()**: se consultan en base de datos las monedas del usuario y se muestran por pantalla.
 * **MyTicketsActivity**: esta actividad permite al usuario ver una lista con todas sus entradas, cada entrada puede abrirse para ver su contenido. Estados: 
    - **onCreate()**: se consultan en base de datos las entradas asociadas al usuario y se muestran por pantalla.
-
-### # Fragments:
-* Fragment al moverse entre las pestañas Proximos y Pasados (conciertos) en la vista artist_details
-* Fragments para los conciertos de la página de inicio
