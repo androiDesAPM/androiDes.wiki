@@ -5,9 +5,15 @@ Implementación si hay que redefinir algún método concreto que se
 considera crítico
 
 ### # Componentes:
-* Artist details: este componente lanza al componente Artist concert, a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes Artist concert y Search view
-* Artist concert: este componente lanza al componente Buy tickets a través del botón "comprar entradas" y se relaciona con los componentes Artist details, Buy tickets y Home page
-* Buy tickets: este componente no lanza a ningún otro componente de nuestra aplicación, sino que llama a terceros. Se relaciona unicamente con el componente Artist concert
+* Home page: este componente lanza otros dos componentes: "Artist concert" cuando el usuario pulse sobre un concierto y "Search Artis"t si el usuario utiliza el buscador.
+* Search artist: lanza "Artist details" cuando el usuario seleccione alguno de los cantantes que se visualizan en pantalla.
+* Artist details: este componente lanza al componente "Artist concert", a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes "Artist concert" y "Search view".
+* Artist concert: este componente lanza al componente "Buy tickets" a través del botón "Comprar entradas" y se relaciona con los componentes "Artist details", "Buy tickets" y "Home page".
+* Buy tickets: este componente no lanza a ningún otro componente de nuestra aplicación, sino que llama a terceros. Se relaciona únicamente con el componente "Artist concert".
+* User profile: lanza los componentes "My coins" y "My tickets", cada uno tiene su correspondiente botón.
+* My coins: no lanza ningún otro componente.
+* My tickets: lanzaría un componente que permita visualizar el contenido de una entrada cuando el usuario pulse en ella. 
+
 ### # Actividades:
 * MainActivity: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: **onCreate()** en este estado se realizarán las llamadas a las Apis necesarias para recuperar los conciertos y mostrarlos por pantalla.
 * MapActivity: en esta actividad se mostrará en un mapa de google una ubicación con los conciertos que se organizarán en ella. Esta ubicación será la nuestra o la que seleccionemos por defecto en caso de no proporcionar la ubicación en tiempo real. También podremos usar una barra de busqueda para mostrar en el mapa los conciertos de la ubicación deseada. Estados: **onCreate()**, se llamará a una API para recuperar la información de los conciertos en una ubicación. Luego se marcará en el mapa tu ubicación y la posición de esos conciertos. **onPause()** , se guardará la información y lo que esté mostrando el mapa para cuando volvamos a esta pantalla.
