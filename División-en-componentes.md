@@ -18,7 +18,7 @@ considera crítico
 
 En el diagrama siguiente se ilustran estos componentes y los componentes a los que lanzan:
 
-![DiagramaComponentes](https://user-images.githubusercontent.com/114180519/228645034-9f5418f3-acc8-4bed-b185-edcfb674864a.png)
+![DiagramaComponentes](https://user-images.githubusercontent.com/114180519/228647482-cca209a1-2f73-4670-8c9e-94f91361537b.png)
 
 ### # Actividades:
 * **MainActivity**: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: 
