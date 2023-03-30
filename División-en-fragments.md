@@ -6,7 +6,7 @@ E.g., en la pantalla X, va a haber un fragment en esta zona
 
 2. En la pantalla del mapa un fragment será el propio mapa.
 
-<img src="https://user-images.githubusercontent.com/74609158/228367451-0f026d2d-7b22-4651-ae22-9fc07bd8b050.png" width="250" height="450">
+<img src="https://user-images.githubusercontent.com/47562043/228900481-5355cecd-2a6e-4951-ad56-6bd1c92ff04f.png" width="250" height="450">
 
 3. En la pantalla de busqueda de un artista habrá un frament para el resultado de la busqueda de los artistas
 
