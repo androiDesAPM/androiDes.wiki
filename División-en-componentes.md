@@ -30,13 +30,13 @@ En el diagrama siguiente se ilustran estos componentes y los componentes a los q
    - **onPause()**: se guardará la información y lo que esté mostrando el mapa para cuando volvamos a esta pantalla.
    - **onResume()**: se reanuda la actividad conservando cambios desde su pausa.
 * **ArtistDetailsActivity**: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto). Estados: 
-   - **onCreate()** en este estado convierte en el contenido de la vista el layout artist_details y crea los Intents para llamar a las actividades disponibles en esta. 
+   - **onCreate()**: se llamará a la API para obtener los conciertos del artista en concreto, tantos los próximos como los pasados.
 * **ConcertDetailsActivity**: el objetivo de esta actividad es mostrar la información del concierto en concreto y permitir al usuario localizar en el mapa el lugar del concierto (posible fragment). Estados: 
    - **onCreate()**: se llamará a una API para recuperar la información del concierto en concreto. 
    - **onPause()**: cambia a este estado al clickar en "Ver en el mapa" que lleva al mapa de la aplicación.
    - **onResume()**: se reanuda la actividad conservando cambios desde su pausa.
 * **BuyTicketsActivity**: el objetivo de esta actividad es permitir al usuario comprar entradas para un concierto, en nuestro caso la compra en sí se realiza fuera de nuestra aplicación (ticketmaster, etc). Estados: 
-   - **onCreate()** guarda el estado de la instancia actual y muestra en el content view el layout buy:ticket.
+   - **onCreate()**: la aplicación cargará las distintas opciones de compra para las entradas de ese concierto. (mockeado)
 * **MyProfileActivity**: esta actividad tiene como objetivo mostrar al usuario su información personal y poder editarla. Además, contiene los botones para que el usuario pueda consultar sus monedas y sus entradas. Estados: 
    - **onCreate()**: se hará una consulta a base de datos para obtener la información del usuario y mostrarla por pantalla.
 * **MyCoinsActivity**: el objetivo de esta actividad es mostrar las monedas de las que dispone un usuario y permitirle realizar donaciones a artistas usando estas monedas. Estados: 
