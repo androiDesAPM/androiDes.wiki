@@ -23,6 +23,7 @@ En el diagrama siguiente se ilustran estos componentes y los componentes a los q
 ### # Actividades:
 * **MainActivity**: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: 
    - **onCreate()**: en este estado se realizarán las llamadas a las Apis necesarias para recuperar los conciertos y mostrarlos por pantalla.
+   - **onPause()**: se conservará la posición de los conciertos listados una vez se acceda a un concierto concreto.
 * **MapActivity**: en esta actividad se mostrará en un mapa de google una ubicación con los conciertos que se organizarán en ella. Esta ubicación será la nuestra o la que seleccionemos por defecto en caso de no proporcionar la ubicación en tiempo real. También podremos usar una barra de busqueda para mostrar en el mapa los conciertos de la ubicación deseada. Estados: 
    - **onCreate()**: se llamará a una API para recuperar la información de los conciertos en una ubicación. Luego se marcará en el mapa tu ubicación y la posición de esos conciertos. 
    - **onPause()**: se guardará la información y lo que esté mostrando el mapa para cuando volvamos a esta pantalla.
