@@ -18,7 +18,7 @@ E.g., en la pantalla X, va a haber un fragment en esta zona
 
 5. En la pantalla de detalles de un concierto habrá un fragment que será el mapa para ubicar dicho concierto
 
-<img src="https://user-images.githubusercontent.com/47562043/228898335-b851ca10-e2b4-4204-b1a7-1e1ba4667eff.png" width="250" height="450">
+<img src="https://user-images.githubusercontent.com/47562043/228900187-6a542d0d-e2ae-4b6e-bc8b-12321005dd98.png" width="250" height="450">
 
 6. En la pantalla de detalles de un artista habrá un fragment que consistirá en una lista con los conciertos de ese artista, habrá un fragment para los próximos conciertos y otro para los pasados
 
