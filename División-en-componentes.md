@@ -10,7 +10,7 @@ considera crítico
 * **Map**: lanza el componente "Artist concert" cuando un usuario selecciona un concierto visible en el mapa.
 * **Search artist**: lanza "Artist details" cuando el usuario seleccione alguno de los cantantes que se visualizan en pantalla.
 * **Artist details**: este componente lanza al componente "Artist concert", a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes "Artist concert" y "Search view". También se podrá accceder al componente de un chat correspondiente a uno de sus conciertos.
-* **Artist concert**: este componente lanza al componente "Buy tickets" a través del botón "Comprar entradas" y se relaciona con los componentes "Artist details", "Buy tickets" y "Home page". En este componente podremos seleccionar el mapa para que nos lleve al componente "Map" y tener una vista más detallada de la ubicación del concierto.
+* **Artist concert**: este componente lanza al componente "Buy tickets" a través del botón "Comprar entradas" y se relaciona con los componentes "Artist details", "Buy tickets" y "Home page". En este componente podremos seleccionar el mapa para que nos lleve al componente "Map" y tener una vista más detallada de la ubicación del concierto. 
 * **Buy tickets**: este componente no lanza a ningún otro componente de nuestra aplicación, sino que llama a terceros. Se relaciona únicamente con el componente "Artist concert".
 * **User profile**: lanza los componentes "My coins" y "My tickets", cada uno tiene su correspondiente botón.
 * **My coins**: no lanza ningún otro componente.
@@ -32,8 +32,8 @@ En el diagrama siguiente se ilustran estos componentes y los componentes a los q
 * **ArtistDetailsActivity**: el objetivo de esta actividad es proporcionar información sobre un artista y permitir al usuario añadirlo a sus favoritos o interactuar con sus conciertos. (posible fragment en Ver fotos de un concierto). Estados: 
    - **onCreate()** en este estado convierte en el contenido de la vista el layout artist_details y crea los Intents para llamar a las actividades disponibles en esta. 
 * **ConcertDetailsActivity**: el objetivo de esta actividad es mostrar la información del concierto en concreto y permitir al usuario localizar en el mapa el lugar del concierto (posible fragment). Estados: 
-   - **onCreate()** 
-   - **onPause()**: si abres el mapa o el mapa es un fragment.
+   - **onCreate()**: se llamará a una API para recuperar la información del concierto en concreto. 
+   - **onPause()**: cambia a este estado al clickar en "Ver en el mapa" que lleva al mapa de la aplicación.
    - **onResume()**: se reanuda la actividad conservando cambios desde su pausa.
 * **BuyTicketsActivity**: el objetivo de esta actividad es permitir al usuario comprar entradas para un concierto, en nuestro caso la compra en sí se realiza fuera de nuestra aplicación (ticketmaster, etc). Estados: 
    - **onCreate()** guarda el estado de la instancia actual y muestra en el content view el layout buy:ticket.
