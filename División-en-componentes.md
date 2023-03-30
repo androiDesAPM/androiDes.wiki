@@ -37,6 +37,8 @@ En el diagrama siguiente se ilustran estos componentes y los componentes a los q
    - **onResume()**: se reanuda la actividad conservando cambios desde su pausa.
 * **BuyTicketsActivity**: el objetivo de esta actividad es permitir al usuario comprar entradas para un concierto, en nuestro caso la compra en sí se realiza fuera de nuestra aplicación (ticketmaster, etc). Estados: 
    - **onCreate()**: la aplicación cargará las distintas opciones de compra para las entradas de ese concierto. (mockeado)
+   - **onPause()**: cambia a este estado al clickar en alguna de las opciones de compra de entradas que redireccionan a páginas fuera de nuestra aplicación.
+   - **onResume()**: se reanuda la actividad conservando cambios desde su pausa.
 * **MyProfileActivity**: esta actividad tiene como objetivo mostrar al usuario su información personal y poder editarla. Además, contiene los botones para que el usuario pueda consultar sus monedas y sus entradas. Estados: 
    - **onCreate()**: se hará una consulta a base de datos para obtener la información del usuario y mostrarla por pantalla.
 * **MyCoinsActivity**: el objetivo de esta actividad es mostrar las monedas de las que dispone un usuario y permitirle realizar donaciones a artistas usando estas monedas. Estados: 
