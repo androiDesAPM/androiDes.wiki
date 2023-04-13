@@ -11,7 +11,7 @@ Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la l
 
 <img src="https://user-images.githubusercontent.com/47562043/228900481-5355cecd-2a6e-4951-ad56-6bd1c92ff04f.png" width="250" height="450">
 
-> Detallar implementación
+> Implementación: se creó un único fragmento que contiene el mapa de esta vista utilizando dos clases: MapFragment (que extiende de Fragment()) y fragment_map.xml. Posteriormente se modificó la vista del mapa (map.xml) para reemplazar el mapa antiguo por el fragment.
 
 3. En la pantalla de busqueda de un artista habrá un frament para el resultado de la busqueda de los artistas
 
