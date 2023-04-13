@@ -44,10 +44,13 @@ Desde la ventana de un concierto próximo específico se puede realizar la compr
 
 ## Página inicial
 
+Cuando el usuario seleccione un concierto en la página inicial se mostrarán en la parte derecha de la pantalla los detalles de dicho concierto.
+
 ![HomeTablet](https://user-images.githubusercontent.com/114180519/231599215-571ca5c3-c20a-4bb7-a08e-35b81a9129b9.png)
 
-
 ## Mapa de conciertos 
+
+De forma similar al caso anterior, cuando el usuario seleccione un concierto en el mapa se mostrará en la parte derecha el concierto con información más detallada.
 
 ![MapaTablet](https://user-images.githubusercontent.com/114180519/231599241-fa3dcb82-fb9c-4119-943f-3d4919e3111d.png)
 
