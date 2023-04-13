@@ -56,5 +56,7 @@ De forma similar al caso anterior, cuando el usuario seleccione un concierto en 
 
 ## Detalles del artista y compra de entradas
 
+Al pulsar el botón "Comprar entradas" de un concierto concreto, se desplegarán en la derecha de la pantalla las opciones de compra disponibles.
+
 ![image](https://user-images.githubusercontent.com/47562043/231814238-2640eed5-7e56-466a-bbe5-9fa99152aeda.png)
 
