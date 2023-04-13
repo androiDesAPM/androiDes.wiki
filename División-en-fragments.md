@@ -23,3 +23,6 @@
 
 <img src="https://user-images.githubusercontent.com/74609158/228366963-e741bf95-42a2-4cc7-ae79-bdb02d442f7f.png" width="250" height="450">
 
+# Toolbar
+
+Dado a que en el diseño inicial de la aplicación no existía ninguna funcionalidad relacionada con un toolbar y que ya disponemos de un bottom navigation bar y de dos search views, se ha decidido carecer de este en la implementación. 
