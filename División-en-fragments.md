@@ -9,13 +9,9 @@
 <img src="https://user-images.githubusercontent.com/47562043/228900481-5355cecd-2a6e-4951-ad56-6bd1c92ff04f.png" width="250" height="450">
 
 3. En la pantalla de busqueda de un artista habrá un frament para el resultado de la busqueda de los artistas
-### Diseño
 
 <img src="https://user-images.githubusercontent.com/47562043/228898335-b851ca10-e2b4-4204-b1a7-1e1ba4667eff.png" width="250" height="450">
-
-### Implementación
-
-Se ha eliminado la actividad de búsqueda de artista y se ha sustituido con un fragmento que aparece al hacer click en la barra de búsqueda de la MainActivity. Este fragmento se desvanece si no hay ningún texto en el buscador o se hace click en el boton "x" de la barra de búsqueda, dejando a la vista la actividad principal.
+Implementación: Se ha eliminado la actividad de búsqueda de artista y se ha sustituido con un fragmento que aparece al hacer click en la barra de búsqueda de la MainActivity. Este fragmento se desvanece si no hay ningún texto en el buscador o se hace click en el boton "x" de la barra de búsqueda, dejando a la vista la actividad principal.
 
 
 4. En la pantalla de la compra de entradas habrá un fragment para las diferentes opciones de compra
