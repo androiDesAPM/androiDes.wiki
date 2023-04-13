@@ -4,9 +4,13 @@
 
 <img src="https://user-images.githubusercontent.com/74609158/228367475-6d3413d6-cdb5-40ff-8a80-7fa09bf46062.png" width="250" height="450">
 
+> Detallar implementación
+
 2. En la pantalla del mapa un fragment será el propio mapa.
 
 <img src="https://user-images.githubusercontent.com/47562043/228900481-5355cecd-2a6e-4951-ad56-6bd1c92ff04f.png" width="250" height="450">
+
+> Detallar implementación
 
 3. En la pantalla de busqueda de un artista habrá un frament para el resultado de la busqueda de los artistas
 
@@ -19,9 +23,13 @@
 
 <img src="https://user-images.githubusercontent.com/47562043/228899722-27d60a71-c233-4e0a-ad1f-51e780430546.png" width="250" height="450">
 
+> Detallar implementación
+
 5. En la pantalla de detalles de un artista habrá un fragment que consistirá en una lista con los conciertos de ese artista, habrá un fragment para los próximos conciertos y otro para los pasados
 
 <img src="https://user-images.githubusercontent.com/74609158/228366963-e741bf95-42a2-4cc7-ae79-bdb02d442f7f.png" width="250" height="450">
+
+> Detallar implementación
 
 # Toolbar
 
