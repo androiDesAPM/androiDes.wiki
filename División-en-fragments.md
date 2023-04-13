@@ -1,4 +1,4 @@
-E.g., en la pantalla X, va a haber un fragment en esta zona
+# División en fragments - Diseño
 
 1. En la pantalla de la home habrá un fragment para cada sección de conciertos. (Uno para artistas favoritos, otro para conciertos con tus generos favoritos y otro para conciertos cerca de ti).
 
@@ -20,3 +20,4 @@ E.g., en la pantalla X, va a haber un fragment en esta zona
 
 <img src="https://user-images.githubusercontent.com/74609158/228366963-e741bf95-42a2-4cc7-ae79-bdb02d442f7f.png" width="250" height="450">
 
+# División en fragments - Implementación
