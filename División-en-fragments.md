@@ -24,7 +24,7 @@ Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la l
 
 <img src="https://user-images.githubusercontent.com/47562043/228899722-27d60a71-c233-4e0a-ad1f-51e780430546.png" width="250" height="450">
 
-> Detallar implementación
+> Implementación: Se ha creado un fragment que representa la lista de opciones de compra de entradas de un concierto. Para esto se usó RecyclerView, se creó una clase TicketAdapter, una data class que representa una opción de la lista y la clase BuyTicketsFragment que contiene la lógica que antes se encontraba en BuyTicketsActivity. 
 
 5. En la pantalla de detalles de un artista habrá un fragment que consistirá en una lista con los conciertos de ese artista, habrá un fragment para los próximos conciertos y otro para los pasados
 
