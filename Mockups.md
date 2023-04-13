@@ -41,3 +41,12 @@ Desde la ventana de un concierto próximo específico se puede realizar la compr
 <img src="https://user-images.githubusercontent.com/47562043/222463293-820718e4-2dae-41e0-a5a2-edfb248ee5cb.png" width="250" height="500">
 
 # Tablet
+
+## Página inicial
+
+![HomeTablet](https://user-images.githubusercontent.com/114180519/231599215-571ca5c3-c20a-4bb7-a08e-35b81a9129b9.png)
+
+
+## Mapa de conciertos 
+
+![MapaTablet](https://user-images.githubusercontent.com/114180519/231599241-fa3dcb82-fb9c-4119-943f-3d4919e3111d.png)
