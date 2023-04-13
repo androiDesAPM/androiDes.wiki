@@ -50,3 +50,8 @@ Desde la ventana de un concierto próximo específico se puede realizar la compr
 ## Mapa de conciertos 
 
 ![MapaTablet](https://user-images.githubusercontent.com/114180519/231599241-fa3dcb82-fb9c-4119-943f-3d4919e3111d.png)
+
+## Detalles del artista y compra de entradas
+
+![image](https://user-images.githubusercontent.com/47562043/231814238-2640eed5-7e56-466a-bbe5-9fa99152aeda.png)
+
