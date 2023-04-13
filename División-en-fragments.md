@@ -4,7 +4,8 @@
 
 <img src="https://user-images.githubusercontent.com/74609158/228367475-6d3413d6-cdb5-40ff-8a80-7fa09bf46062.png" width="250" height="450">
 
-> Detallar implementación
+> Implementación: En este caso se crearon tres fragmentos. Uno para los conciertos de tus artistas favoritos, otro para los conciertos de tus géneros musicales preferidos y un tercero para los conciertos cerca de ti.
+Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la lógica que antes estaba en el MainActivity.
 
 2. En la pantalla del mapa un fragment será el propio mapa.
 
