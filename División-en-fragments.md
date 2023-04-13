@@ -30,7 +30,7 @@ Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la l
 
 <img src="https://user-images.githubusercontent.com/74609158/228366963-e741bf95-42a2-4cc7-ae79-bdb02d442f7f.png" width="250" height="450">
 
-> Detallar implementación
+> Implementación: Se han creado dos fragments, uno para la lista de conciertos futuros y otro para la de conciertos que ya han pasado. Se implementaron también sus respectivas clases que extienden de Fragment(), donde se encuentra la lógica que anteriormente estaba en ArtistDetailsActivity. Así los fragments se encargarán de buscar los conciertos del artista con una llamada a la API. A partir del fragment de conciertos futuros se puede llegar a la vista de Detalles de un concierto.
 
 # Toolbar
 
