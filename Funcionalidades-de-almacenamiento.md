@@ -1,5 +1,5 @@
 # Base de datos Firebase
-
+Base de datos en la nube que usaremos principalmente para guardar la información de nuestros usuarios. Las cuentas registradas, sus datos personales necesarios, géneros y artistas favoritos, la ubicación por defecto, tickets comprados y la cantidad de sus monedas virtuales
 
 
 # Caché
