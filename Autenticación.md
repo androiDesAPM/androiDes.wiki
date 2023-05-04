@@ -1,0 +1,2 @@
+# Autenticación con Firebase
+Mediante el uso de las utilidades de autenticación de Firebase se ha creado una actividad que permite tanto el login como el registro de un usuario. De esta forma la aplicación tendrá una personalización diferente dependiendo del usuario
