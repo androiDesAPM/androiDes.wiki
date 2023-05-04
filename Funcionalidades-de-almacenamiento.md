@@ -4,4 +4,4 @@ Base de datos en la nube que usaremos principalmente para guardar la informació
 
 # Caché
 Contaremos con una caché al iniciar la página de la home, la cual se encargará de almacenar el resulta de tres llamadas a la Api al iniciar la aplicación.
-Estas son las encargadas de recuperar los conciertos de tus artistas favoritos, géneros favoritos y conciertos cerca de ti. Información que podremos usar más adelante por ejemplo al marcar los conciertos en el mapa por primera vez.
+Estas son las encargadas de recuperar los conciertos de tus artistas favoritos, géneros favoritos y conciertos cerca de ti. Información que podremos usar más adelante por ejemplo al marcar los conciertos en el mapa por primera vez. Además, el usuario podrá refrescar la página al arrastrar/deslizar, en ese caso se harán las llamadas pertinentes a la api aunque ya hubiese datos en la memoria caché
