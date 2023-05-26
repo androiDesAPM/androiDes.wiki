@@ -47,3 +47,9 @@ En el diagrama siguiente se ilustran estos componentes y los componentes a los q
    - **onCreate()**: se consultan en base de datos las monedas del usuario y se muestran por pantalla.
 * **MyTicketsActivity**: esta actividad permite al usuario ver una lista con todas sus entradas, cada entrada puede abrirse para ver su contenido. Estados: 
    - **onCreate()**: se consultan en base de datos las entradas asociadas al usuario y se muestran por pantalla.
+* **ArtistPhotosActivity**: esta actividad muestra la lista de fotos de un artista concreto subidas por los usuarios.
+   - **onCreate()**: se consultan en base de datos las fotos asociadas a ese artista y se muestran por pantalla.
+
+
+
+
