@@ -11,3 +11,6 @@ En esta actividad tenemos tres corrutinas, implementadose cada una en su fragmen
 
 ### - MapActivity:
 En esta actividad encontramos el fragment encargado de mostrar el mapa. Aquí tendremos una corrutina encargada de inicializar el mapa.
+
+### - ConcertDetailsActivity: 
+En esta actividad tenemos una corrutina en la que se llama a una función que se encarga de mostrar los detalles de un concierto incluyendo la imagen, el concierto llega como un intent, y se pasa tanto desde los fragments de la mainActivity (conciertos de nuestros artistas favoritos,conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual), como desde el fragment de conciertos futuros de artistDetailsActivity
