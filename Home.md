@@ -1,4 +1,7 @@
-Welcome to the androiDes wiki!
+Welcome to the ShowMustGoOn wiki!
+
+
+<img src="https://github.com/androiDesAPM/androiDes/assets/74609158/2190bc47-3b0c-4144-9d7d-32f7cead4acd" width="550" height="500">
 
 Nombre del grupo: androiDes
 
