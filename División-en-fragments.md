@@ -25,6 +25,8 @@ Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la l
 
 > Implementación: Se han creado dos fragments, uno para la lista de conciertos futuros y otro para la de conciertos que ya han pasado. Se implementaron también sus respectivas clases que extienden de Fragment(), donde se encuentra la lógica que anteriormente estaba en ArtistDetailsActivity. Así los fragments se encargarán de buscar los conciertos del artista con una llamada a la API. A partir del fragment de conciertos futuros se puede llegar a la vista de Detalles de un concierto.
 
+5.MyProfileFavArtistsFragment 
+
 # Toolbar
 
 Dado a que en el diseño inicial de la aplicación no existía ninguna funcionalidad relacionada con un toolbar y que ya disponemos de un bottom navigation bar y de dos search views, se ha decidido carecer de este en la implementación. 
