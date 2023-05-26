@@ -1,0 +1,1 @@
+- Cuando se accede a la galería de un artista y al seleccionar el botón de subir imagen se abre tu galería. Si desde la galería no se selecciona una imagen y se le da al botón de volver se produce un error en la app.
