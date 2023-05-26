@@ -28,3 +28,10 @@ Funcionalidades no críticas:
 * Los usuarios podrán comprar las entradas de los conciertos (esto será mockeado)
 * Los usuarios podrán sincronizarse con Spotify
 * Los usuarios podrán sincronizarse con Google Calendar
+
+Ya finalizada la aplicación las funcionalidades que quedan como trabajo futuro son las siguientes:
+* Los usuarios podrán crear grupos con otros usuarios para ir juntos al concierto
+* Los usuarios podrán recibir tokens dentro de la aplicación. Actualmente al registrarte recibes 1000 tokens pero queda como trabajo futuro añadir otros métodos para conseguir tokens.
+* Los usuarios podrán compartir vídeos y audios del concierto.
+* Los usuarios podrán escanear canciones con Shazam y ver próximos conciertos del artista
+* Los usuarios podrán sincronizarse con Google Calendar
