@@ -25,7 +25,13 @@ Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la l
 
 > Implementación: Se han creado dos fragments, uno para la lista de conciertos futuros y otro para la de conciertos que ya han pasado. Se implementaron también sus respectivas clases que extienden de Fragment(), donde se encuentra la lógica que anteriormente estaba en ArtistDetailsActivity. Así los fragments se encargarán de buscar los conciertos del artista con una llamada a la API. A partir del fragment de conciertos futuros se puede llegar a la vista de Detalles de un concierto.
 
-5.En la pantalla de Mi perfil habrá un fragment para mostrar los artistas favoritos del usuario. Se implementó además la clase MyProfileFavArtistsFragment, en la que se obtiene de la base de datos la lista de artistas favoritos del usuario actual. 
+5. En la pantalla de Mi perfil habrá un fragment para mostrar los artistas favoritos del usuario.
+
+<img src="https://github.com/androiDesAPM/androiDes/assets/74609158/0a54a451-34bb-468d-8cd4-b5cb9e92e0e5" width="250" height="460">
+
+> Implementación: Se ha creado un fragment y se implementó la clase MyProfileFavArtistsFragment, en la que se obtiene de la base de datos la lista de artistas favoritos del usuario actual. 
+
+
 
 
 # Toolbar
