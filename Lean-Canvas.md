@@ -1,0 +1,1 @@
+Imagen del Lean Canvas
