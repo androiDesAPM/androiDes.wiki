@@ -5,3 +5,5 @@ Si desde la galería no se selecciona una imagen y se le da al botón de volver 
 Esta no se actualiza de manera automática y tendremos que volver a darle al icono para que muestre la imagen del artista. Si no, quedará la imagen por defecto
 
 - A veces puede ser que el botón del mapa para mover la cámara a tu ubicación no funcione.
+
+- Al abrir el mapa este solicitará los permisos para tu ubicación. Independientemente de la respuesta puede ser que el mapa no se actualice en ese momento, por lo que tendremos que volver a acceder a él para que comience su actividad normal.
