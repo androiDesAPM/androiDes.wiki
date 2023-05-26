@@ -13,20 +13,13 @@ Se crearon tres clases nuevas que extienden de Fragment(), dejando en ellas la l
 
 > Implementación: se creó un único fragmento que contiene el mapa de esta vista utilizando dos clases: MapFragment (que extiende de Fragment()) y fragment_map.xml. Posteriormente se modificó la vista del mapa (map.xml) para reemplazar el mapa antiguo por el fragment.
 
-3. En la pantalla de busqueda de un artista habrá un frament para el resultado de la busqueda de los artistas
-
-<img src="https://user-images.githubusercontent.com/47562043/228898335-b851ca10-e2b4-4204-b1a7-1e1ba4667eff.png" width="250" height="450">
-
-> Implementación: Se ha eliminado la actividad de búsqueda de artista y se ha sustituido con un fragmento que aparece al hacer click en la barra de búsqueda de la MainActivity. Este fragmento se desvanece si no hay ningún texto en el buscador o se hace click en el boton "x" de la barra de búsqueda, dejando a la vista la actividad principal.
-
-
-4. En la pantalla de la compra de entradas habrá un fragment para las diferentes opciones de compra
+3. En la pantalla de la compra de entradas habrá un fragment para las diferentes opciones de compra
 
 <img src="https://user-images.githubusercontent.com/47562043/228899722-27d60a71-c233-4e0a-ad1f-51e780430546.png" width="250" height="450">
 
 > Implementación: Se ha creado un fragment que representa la lista de opciones de compra de entradas de un concierto. Para esto se usó RecyclerView, se creó una clase TicketAdapter, una data class que representa una opción de la lista y la clase BuyTicketsFragment que contiene la lógica que antes se encontraba en BuyTicketsActivity. 
 
-5. En la pantalla de detalles de un artista habrá un fragment que consistirá en una lista con los conciertos de ese artista, habrá un fragment para los próximos conciertos y otro para los pasados
+4. En la pantalla de detalles de un artista habrá un fragment que consistirá en una lista con los conciertos de ese artista, habrá un fragment para los próximos conciertos y otro para los pasados
 
 <img src="https://user-images.githubusercontent.com/74609158/228366963-e741bf95-42a2-4cc7-ae79-bdb02d442f7f.png" width="250" height="450">
 
