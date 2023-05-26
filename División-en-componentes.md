@@ -15,10 +15,12 @@ considera crítico
 * **User profile**: lanza los componentes "My coins" y "My tickets", cada uno tiene su correspondiente botón.
 * **My coins**: no lanza ningún otro componente.
 * **My tickets**: lanzaría un componente que permita visualizar el contenido de una entrada cuando el usuario pulse en ella. 
+* **Artist Photos**: componente que muestra las fotos de los conciertos de un artista. Permite al usuario subir fotos desde su dispositivo
 
 En el diagrama siguiente se ilustran estos componentes y los componentes a los que lanzan:
 
-![DiagramaComponentes](https://user-images.githubusercontent.com/114180519/228647482-cca209a1-2f73-4670-8c9e-94f91361537b.png)
+![DiagramaFinal](https://github.com/androiDesAPM/androiDes/assets/114180519/089cbf00-bf6f-4224-a322-966359d32691)
+
 
 ### # Actividades:
 * **MainActivity**: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: 
