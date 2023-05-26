@@ -6,8 +6,8 @@ considera crítico
 
 ### # Componentes:
 * **Login Page**: componente que permite al usuario iniciar sesión o registrarse en la aplicación, en este último caso lanzaría el componete "Register Page". En caso de iniciar sesión correctamente se lanzaría la "Home Page".
-* **Register Page**: componente que permite crear un nuevo usuario. Lanza el componente "Register Prefences".
-* **Register Prefences**: permite al usuario escoger géneros musicales de su preferencia y lanza la "Home page" una vez seleccionados.
+* **Register Page**: componente que permite crear un nuevo usuario. Lanza el componente "Register Preferences".
+* **Register Preferences**: permite al usuario escoger géneros musicales de su preferencia y lanza la "Home page" una vez seleccionados.
 * **Navigation Bar**: este componente está presente en todas las pantallas de la aplicación y dispone de tres botones que lanzan su correspondiente componente: "Home page", "Map" y "User profile".
 * **Home page**: este componente lanza otros dos componentes: "Artist concert" cuando el usuario pulse sobre un concierto y "Search Artist" si el usuario utiliza el buscador.
 * **Map**: lanza el componente "Artist concert" cuando un usuario selecciona un concierto visible en el mapa.
