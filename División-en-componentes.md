@@ -5,11 +5,14 @@ Implementación si hay que redefinir algún método concreto que se
 considera crítico
 
 ### # Componentes:
+* **Login Page**: componente que permite al usuario iniciar sesión o registrarse en la aplicación, en este último caso lanzaría el componete "Register Page". En caso de iniciar sesión correctamente se lanzaría la "Home Page".
+* **Register Page**: componente que permite crear un nuevo usuario. Lanza el componente "Register Prefences".
+* **Register Prefences**: permite al usuario escoger géneros musicales de su preferencia y lanza la "Home page" una vez seleccionados.
 * **Navigation Bar**: este componente está presente en todas las pantallas de la aplicación y dispone de tres botones que lanzan su correspondiente componente: "Home page", "Map" y "User profile".
 * **Home page**: este componente lanza otros dos componentes: "Artist concert" cuando el usuario pulse sobre un concierto y "Search Artist" si el usuario utiliza el buscador.
 * **Map**: lanza el componente "Artist concert" cuando un usuario selecciona un concierto visible en el mapa.
 * **Search artist**: lanza "Artist details" cuando el usuario seleccione alguno de los cantantes que se visualizan en pantalla.
-* **Artist details**: este componente lanza al componente "Artist concert", a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes "Artist concert" y "Search view". También se podrá accceder al componente de un chat correspondiente a uno de sus conciertos.
+* **Artist details**: este componente lanza al componente "Artist concert", a través de los botones "Ver más" que se encuentran a lado de cada concierto de dicho artista, se relaciona con los componentes "Artist concert", "Search view" y "Artists Photos". También se podrá acceder al componente de un chat correspondiente a uno de sus conciertos.
 * **Artist concert**: este componente lanza al componente "Buy tickets" a través del botón "Comprar entradas" y se relaciona con los componentes "Artist details", "Buy tickets" y "Home page". En este componente podremos seleccionar el mapa para que nos lleve al componente "Map" y tener una vista más detallada de la ubicación del concierto. 
 * **Buy tickets**: este componente no lanza a ningún otro componente de nuestra aplicación, sino que llama a terceros. Se relaciona únicamente con el componente "Artist concert".
 * **User profile**: lanza los componentes "My coins" y "My tickets", cada uno tiene su correspondiente botón.
@@ -19,10 +22,15 @@ considera crítico
 
 En el diagrama siguiente se ilustran estos componentes y los componentes a los que lanzan:
 
-![DiagramaFinal](https://github.com/androiDesAPM/androiDes/assets/114180519/089cbf00-bf6f-4224-a322-966359d32691)
-
+![DiagramaFinal](https://github.com/androiDesAPM/androiDes/assets/114180519/5ed2b639-6fcf-46f7-8f73-53eed5f793a1)
 
 ### # Actividades:
+* **AuthActivity**: esta actividad muestra una pantalla en la que el usuario puede iniciar sesión o registrarse.
+   - **onCreate()**: se construye la página de login con los elementos necesarios para introducir email y contraseña y los botones "Iniciar sesión" y "Resgitrarse".
+* **RegisterActivity**: esta actividad muestra un formulario en el que se deben introducir una serie de datos personales para crear un nuevo usuario en la aplicación.
+   - **onCreate()**: se construye el formulario de resgistro.
+* **RegisterPreferencesActivity**: esta actividad permite al usuario seleccionar tres géneros musicales de su preferencia para recomendar conciertos en base a ellos.
+   - **onCreate()**: se muestra una lista de géneros donde el usuario podrá escoger tres de ellos.
 * **MainActivity**: nuestra actividad principal y Home de nuestra aplicación. En ella veremos de manera rápida los conciertos de nuestros artistas favoritos, conciertos con los géneros musicales que nos gustan y los conciertos más cercanos de nuestra ubicación actual en el caso de permitirnos acceder a ella. En caso contrario de una ubicación por defecto seleccionada por el usuario. Estados: 
    - **onCreate()**: en este estado se realizarán las llamadas a las Apis necesarias para recuperar los conciertos y mostrarlos por pantalla.
    - **onPause()**: se conservará la posición de los conciertos listados una vez se acceda a un concierto concreto.
